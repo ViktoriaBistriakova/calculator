@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: calculator
+vacation:
+  personal-income-tax: 0.13
