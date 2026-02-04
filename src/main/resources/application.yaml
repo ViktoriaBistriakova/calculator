@@ -3,3 +3,13 @@ spring:
     name: calculator
 vacation:
   personal-income-tax: 0.13
+integration:
+  isDayOff:
+    url:
+      default: "https://isdayoff.ru/"
+      add-holidays: "&holiday=1"
+      obtaining-data-for-arbitrary-period:
+        date-start: "api/getdata?date1="
+        date-end: "&date2="
+    service-response:
+      holiday: 8
